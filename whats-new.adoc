@@ -20,6 +20,24 @@ I miglioramenti descritti in questa pagina sono specifici per la gestione di Clo
 
 
 
+[[30-november-2026]]
+== 30 novembre 2026
+
+
+
+[[support-for-google-cloud-data-boundary]]
+=== Supporto per il perimetro dei dati di Google Cloud
+
+Ora puoi distribuire Cloud Volumes ONTAP nei progetti Google Cloud gestiti da un pacchetto di controllo Assured Workloads. I carichi di lavoro di Cloud Volumes ONTAP operano quindi con gli stessi controlli di residenza dei dati e di accesso che la tua organizzazione applica agli altri carichi di lavoro di Google Cloud.
+
+Cloud Volumes ONTAP attualmente supporta il pacchetto di controllo EU Data Boundary.
+
+Il supporto per i limiti dei dati non introduce una nuova licenza Cloud Volumes ONTAP né un costo per le funzionalità. Continuano ad applicarsi i costi della tua licenza Cloud Volumes ONTAP e dell'infrastruttura Google Cloud. Google gestisce separatamente i termini di licenza e supporto di Assured Workloads.
+
+Per ulteriori informazioni, consulta link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-data-boundary-gcp.html["Configura Cloud Volumes ONTAP con un perimetro dei dati di Google Cloud"^].
+
+
+
 [[24-november-2026]]
 == 24 novembre 2026
 

@@ -479,7 +479,14 @@ Consulta questa tabella per comprendere la variante di VM e il numero di LSSD su
 
 Per il supporto delle regioni di Google Cloud, vedere https://www.netapp.com/cloud-volumes-ontap/supported-regions/["Regioni globali di Cloud Volumes"^].
 
-.Link correlati
+
+NOTE: Se usi un confine dei dati per soddisfare i requisiti di residenza dei dati, si applicano ulteriori limitazioni regionali. Per ulteriori informazioni, consulta link:task-data-boundary-gcp.html["Configurare Cloud Volumes ONTAP con un Google Cloud Data Boundary"].
+
+
+
+[[more-information]]
+== Ulteriori informazioni
+
 * https://cloud.google.com/compute/docs/disks/["Documentazione di Google Cloud: Opzioni di archiviazione"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n1_machines["Documentazione Google Cloud: tipologie di macchine general purpose della serie N1"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n2_series["Documentazione Google Cloud: tipologie di macchine general purpose della serie N2"^]
