@@ -100,7 +100,7 @@ I limiti non includono il root disk, il core disk e la VNVRAM.
 * È possibile visualizzare la capacità massima del sistema quando si utilizzano solo dischi e quando si utilizzano dischi e il tiering dei dati freddi verso lo storage a oggetti.
 * I sistemi a nodo singolo e le coppie HA che utilizzano dischi gestiti hanno un massimo di 32 TiB per disco. Il numero di dischi supportati varia in base alle dimensioni della VM.
 * I sistemi HA che utilizzano blob di pagina hanno un massimo di 8 TiB per blob di pagina. Il numero di dischi supportati varia in base alle dimensioni della VM.
-* Il limite di 896 TiB basato su disco elencato per i sistemi a nodo singolo con determinate dimensioni di VM è il limite _testato_.
+* Il limite di 896 TiB basato su disco indicato per i sistemi a nodo singolo e i sistemi HA per specifiche dimensioni di VM è il limite _testato_.
 
 
 
@@ -119,7 +119,7 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 
 [cols="14,20,31"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per nodo | Capacità massima del sistema con soli dischi 
+| Dimensione della VM | Numero massimo di dischi dati supportati per nodo | Capacità massima del sistema con soli dischi 
 
 
 | DS4_v2 | 29 | 896 TiB 
@@ -167,6 +167,21 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 | E80ids_v4 | 61 | 896 TiB 
 
 
+| E8bds_v5 | 13 | 416 TiB 
+
+
+| E16bds_v5 | 28 | 896 TiB 
+
+
+| E32bds_v5 | 28 | 896 TiB 
+
+
+| E48bds_v5 | 28 | 896 TiB 
+
+
+| E64bds_v5 | 28 | 896 TiB 
+
+
 | E4ds_v5 | 5 | 160 TiB 
 
 
@@ -185,7 +200,179 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 | E64ds_v5 | 29 | 896 TiB 
 
 
+| E104ids_v5 | 61 | 896 TiB 
+
+
+| E4ds_v6 | 9 | 288 TiB 
+
+
+| E20ds_v6 | 45 | 896 TiB 
+
+
+| E32ds_v6 | 61 | 896 TiB 
+
+
+| E48ds_v6 | 61 | 896 TiB 
+
+
+| E64ds_v6 | 61 | 896 TiB 
+
+
 | L8s_v3 | 12 | 384 TiB 
+
+
+| L16s_v3 | 28 | 896 TiB 
+
+
+| L32s_v3 | 28 | 896 TiB 
+
+
+| L48s_v3 | 28 | 896 TiB 
+
+
+| L64s_v3 | 28 | 896 TiB 
+|===
+
+
+==== Coppie HA in un'unica zona di disponibilità con dischi gestiti condivisi
+
+[cols="14,20,31"]
+|===
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA | Capacità massima del sistema con soli dischi 
+
+
+| E8ds_v4 | 12 | 384 TiB 
+
+
+| E32ds_v4 | 28 | 896 TiB 
+
+
+| E48ds_v4 | 28 | 896 TiB 
+
+
+| E80ids_v4 | 28 | 896 TiB 
+
+
+| E8bds_v5 | 12 | 384 TiB 
+
+
+| E16bds_v5 | 28 | 896 TiB 
+
+
+| E32bds_v5 | 28 | 896 TiB 
+
+
+| E48bds_v5 | 28 | 896 TiB 
+
+
+| E64bds_v5 | 28 | 896 TiB 
+
+
+| E8ds_v5 | 12 | 384 TiB 
+
+
+| E20ds_v5 | 28 | 896 TiB 
+
+
+| E32ds_v5 | 28 | 896 TiB 
+
+
+| E48ds_v5 | 28 | 896 TiB 
+
+
+| E64ds_v5 | 28 | 896 TiB 
+
+
+| E104ids_v5 | 61 | 896 TiB 
+
+
+| E20ds_v6 | 45 | 896 TiB 
+
+
+| E32ds_v6 | 61 | 896 TiB 
+
+
+| E48ds_v6 | 61 | 896 TiB 
+
+
+| E64ds_v6 | 61 | 896 TiB 
+
+
+| L16s_v3 | 28 | 896 TiB 
+
+
+| L32s_v3 | 28 | 896 TiB 
+
+
+| L48s_v3 | 28 | 896 TiB 
+
+
+| L64s_v3 | 28 | 896 TiB 
+|===
+
+
+==== Coppie HA in più zone di disponibilità con dischi gestiti condivisi
+
+[cols="14,20,31"]
+|===
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA | Capacità massima del sistema con soli dischi 
+
+
+| E8bds_v5 | 12 | 384 TiB 
+
+
+| E16bds_v5 | 28 | 896 TiB 
+
+
+| E32bds_v5 | 28 | 896 TiB 
+
+
+| E48bds_v5 | 28 | 896 TiB 
+
+
+| E64bds_v5 | 28 | 896 TiB 
+
+
+| E8ds_v4 | 12 | 384 TiB 
+
+
+| E32ds_v4 | 28 | 896 TiB 
+
+
+| E48ds_v4 | 28 | 896 TiB 
+
+
+| E80ids_v4 | 28 | 896 TiB 
+
+
+| E8ds_v5 | 12 | 384 TiB 
+
+
+| E20ds_v5 | 28 | 896 TiB 
+
+
+| E32ds_v5 | 28 | 896 TiB 
+
+
+| E48ds_v5 | 28 | 896 TiB 
+
+
+| E64ds_v5 | 28 | 896 TiB 
+
+
+| E104ids_v5 | 61 | 896 TiB 
+
+
+| E20ds_v6 | 45 | 896 TiB 
+
+
+| E32ds_v6 | 61 | 896 TiB 
+
+
+| E48ds_v6 | 61 | 896 TiB 
+
+
+| E64ds_v6 | 61 | 896 TiB 
 
 
 | L16s_v3 | 28 | 896 TiB 
@@ -205,7 +392,7 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 
 [cols="14,20,31"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA | Capacità massima del sistema con soli dischi 
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA | Capacità massima del sistema con soli dischi 
 
 
 | DS4_v2 | 29 | 232 TiB 
@@ -239,100 +426,21 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 
 
 | E80ids_v4 | 61 | 488 TiB 
-|===
 
 
-==== Coppie HA in un'unica zona di disponibilità con dischi gestiti condivisi
-
-[cols="14,20,31"]
-|===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA | Capacità massima del sistema con soli dischi 
+| E8ds_v5 | 13 | 104 TiB 
 
 
-| E8ds_v4 | 12 | 384 TiB 
+| E20ds_v5 | 29 | 232 TiB 
 
 
-| E32ds_v4 | 28 | 896 TiB 
+| E32ds_v5 | 29 | 232 TiB 
 
 
-| E48ds_v4 | 28 | 896 TiB 
+| E48ds_v5 | 29 | 232 TiB 
 
 
-| E80ids_v4 | 28 | 896 TiB 
-
-
-| E8ds_v5 | 12 | 384 TiB 
-
-
-| E20ds_v5 | 28 | 896 TiB 
-
-
-| E32ds_v5 | 28 | 896 TiB 
-
-
-| E48ds_v5 | 28 | 896 TiB 
-
-
-| E64ds_v5 | 28 | 896 TiB 
-
-
-| L16s_v3 | 28 | 896 TiB 
-
-
-| L32s_v3 | 28 | 896 TiB 
-
-
-| L48s_v3 | 28 | 896 TiB 
-
-
-| L64s_v3 | 28 | 896 TiB 
-|===
-
-
-==== Coppie HA in più zone di disponibilità con dischi gestiti condivisi
-
-[cols="14,20,31"]
-|===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA | Capacità massima del sistema con soli dischi 
-
-
-| E8ds_v4 | 12 | 384 TiB 
-
-
-| E32ds_v4 | 28 | 896 TiB 
-
-
-| E48ds_v4 | 28 | 896 TiB 
-
-
-| E80ids_v4 | 28 | 896 TiB 
-
-
-| E8ds_v5 | 12 | 384 TiB 
-
-
-| E20ds_v5 | 28 | 896 TiB 
-
-
-| E32ds_v5 | 28 | 896 TiB 
-
-
-| E48ds_v5 | 28 | 896 TiB 
-
-
-| E64ds_v5 | 28 | 896 TiB 
-
-
-| L16s_v3 | 28 | 896 TiB 
-
-
-| L32s_v3 | 28 | 896 TiB 
-
-
-| L48s_v3 | 28 | 896 TiB 
-
-
-| L64s_v3 | 28 | 896 TiB 
+| E64ds_v5 | 29 | 232 TiB 
 |===
 
 
@@ -354,7 +462,7 @@ Single node ha due opzioni di licenza basate sui nodi: PAYGO Premium e BYOL.
 ====
 [cols="14,20,31,33"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
+| Dimensione della VM | Numero massimo di dischi dati supportati per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
 
 
 | DS5_v2 | 61 | 368 TiB | 368 TiB 
@@ -401,7 +509,7 @@ Single node ha due opzioni di licenza basate sui nodi: PAYGO Premium e BYOL.
 ====
 [cols="10,18,18,18,18,18"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con più licenze 
+| Dimensione della VM | Numero massimo di dischi dati supportati per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con licenze multiple 
 
 
 2+|  | *Solo dischi* | *Dischi + data tiering* | *Solo dischi* | *Dischi + data tiering* 
@@ -484,7 +592,7 @@ Le coppie HA hanno due tipi di configurazione: blob di pagina e zone di disponib
 ====
 [cols="14,20,31,33"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
 
 
 | DS5_v2 | 61 | 368 TiB | 368 TiB 
@@ -516,7 +624,7 @@ Le coppie HA hanno due tipi di configurazione: blob di pagina e zone di disponib
 ====
 [cols="14,20,31,33"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
 
 
 | E32ds_v4 | 28 | 368 TiB | 368 TiB 
@@ -545,7 +653,7 @@ Le coppie HA hanno due tipi di configurazione: blob di pagina e zone di disponib
 ====
 [cols="10,18,18,18,18,18"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con più licenze 
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con licenze multiple 
 
 
 2+|  | *Solo dischi* | *Dischi + data tiering* | *Solo dischi* | *Dischi + data tiering* 
@@ -589,7 +697,7 @@ Le coppie HA hanno due tipi di configurazione: blob di pagina e zone di disponib
 ====
 [cols="10,18,18,18,18,18"]
 |===
-| Dimensione della VM | Numero massimo di dischi dati per una coppia HA 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con più licenze 
+| Dimensione della VM | Numero massimo di dischi dati supportati per una coppia HA 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con licenze multiple 
 
 
 2+|  | *Solo dischi* | *Dischi + data tiering* | *Solo dischi* | *Dischi + data tiering* 

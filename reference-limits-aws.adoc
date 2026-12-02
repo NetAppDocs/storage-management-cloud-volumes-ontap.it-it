@@ -133,7 +133,7 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 |===
 
 
-| Istanza | Numero massimo di dischi per nodo | Capacità massima del sistema con soli dischi 
+| Istanza | Numero massimo di dischi supportati per nodo | Capacità massima del sistema con soli dischi 
 
 
 | istanze c5, m5 e r5 | 21 | 336 TiB 
@@ -156,7 +156,7 @@ NOTE: Per i limiti massimi di capacità del sistema e di capacità di tiering de
 |===
 
 
-| Istanza | Numero massimo di dischi per nodo | Capacità massima del sistema con soli dischi 
+| Istanza | Numero massimo di dischi supportati per nodo | Capacità massima del sistema con soli dischi 
 
 
 | istanze c5, m5 e r5 | 18 | 288 TiB 
@@ -188,7 +188,7 @@ Le regioni AWS Secret Cloud e Top Secret Cloud supportano l'acquisto di più lic
 
 [cols="18,18,32,32"]
 |===
-| Istanza | Numero massimo di dischi per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
+| Istanza | Numero massimo di dischi supportati per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
 
 
 | istanze c5, m5 e r5 | 21 ^1^ | 336 TiB | 368 TiB 
@@ -210,7 +210,7 @@ Le regioni AWS Secret Cloud e Top Secret Cloud supportano l'acquisto di più lic
 
 [cols="18,18,16,16,16,16"]
 |===
-| Istanza | Numero massimo di dischi per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con più licenze 
+| Istanza | Numero massimo di dischi supportati per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con licenze multiple 
 
 
 2+|  | *Solo dischi* | *Dischi + data tiering* | *Solo dischi* | *Dischi + data tiering* 
@@ -235,7 +235,7 @@ Le regioni AWS Secret Cloud e Top Secret Cloud supportano l'acquisto di più lic
 
 [cols="18,18,32,32"]
 |===
-| Istanza | Numero massimo di dischi per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
+| Istanza | Numero massimo di dischi supportati per nodo | Capacità massima del sistema con soli dischi | Capacità massima del sistema con dischi e tiering dei dati 
 
 
 | istanze c5, m5 e r5 | 18 ^1^ | 288 TiB | 368 TiB 
@@ -257,7 +257,7 @@ Le regioni AWS Secret Cloud e Top Secret Cloud supportano l'acquisto di più lic
 
 [cols="18,18,16,16,16,16"]
 |===
-| Istanza | Numero massimo di dischi per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con più licenze 
+| Istanza | Numero massimo di dischi supportati per nodo 2+| Capacità massima del sistema con una licenza 2+| Capacità massima del sistema con licenze multiple 
 
 
 2+|  | *Solo dischi* | *Dischi + data tiering* | *Solo dischi* | *Dischi + data tiering* 
@@ -332,7 +332,7 @@ Le istanze elencate di seguito sono per le famiglie di istanze c5, m5 e r5.
 
 [cols="6*"]
 |===
-| Configurazione | Tipo di istanza | Numero massimo di IP privati per interfaccia | IP rimanenti dopo la distribuzione ^1^ | Max storage VM senza una mgmt LIF ^2,3^ | Numero massimo di storage VM con una mgmt LIF ^2,3^ 
+| Configurazione | Tipo di istanza | Numero massimo di indirizzi IP privati per interfaccia | Numero di IP rimanenti dopo la distribuzione ^1^ | Numero massimo di VM di storage senza una LIF di gestione ^2,3^ | Numero massimo di VM di storage con una LIF di gestione ^2,3^ 
 
 
 .9+| *Singolo nodo* | *.xlarge | 15 | 9 | 10 | 5 

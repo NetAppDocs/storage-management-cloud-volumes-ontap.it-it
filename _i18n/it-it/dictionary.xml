@@ -6148,8 +6148,6 @@
   <block id="54fe37b73954e37cae21db9bbd66c952" category="inline-link">Scopri le opzioni di licensing di Cloud Volumes ONTAP</block>
   <block id="34076b805502c0cfbcd6caea2f061842" category="admonition">Per i limiti massimi di capacità del sistema e di capacità di tiering dei dati per configurazioni a nodo singolo e coppia HA, fare riferimento a <block ref="23480a14d285390e1b7e1d67acd7bce6" category="inline-xref-macro-rx"></block>.</block>
   <block id="d9a17c1c9e8ef6866e4dbeef41c741b2" category="cell">Istanza</block>
-  <block id="4f42986706a322f09678a2f25be54dd9" category="cell">Numero massimo di dischi per nodo</block>
-  <block id="a9b87ab892cc3b768d5fb6b4d85fcdd5" category="cell">Capacità massima del sistema con soli dischi</block>
   <block id="92c56680c1760869861a8044ea57048a" category="cell">istanze c5, m5 e r5</block>
   <block id="3c59dc048e8850243be8079a5c74d079" category="cell">21</block>
   <block id="656b5219a3072e1d0ff3209fb7749f9b" category="cell">336 TiB</block>
@@ -6165,13 +6163,10 @@
   <block id="275e3ef1a302e67e93bcf0f30d566f74" category="inline-link">Scopri come aggiungere licenze di sistema aggiuntive a Cloud Volumes ONTAP</block>
   <block id="de9d6749570efc87e63811b5947fc250" category="paragraph">Le regioni AWS Secret Cloud e Top Secret Cloud supportano l'acquisto di più licenze basate su nodi a partire da Cloud Volumes ONTAP 9.12.1.</block>
   <block id="fff4bb20e652c529e2e22e76e56ed9b5" category="section-title">Nodo singolo con PAYGO Premium</block>
-  <block id="ed25cf65ff8cb4908d3211e5fc114a11" category="cell">Capacità massima del sistema con dischi e tiering dei dati</block>
   <block id="40959eff270cd482e3813b16716a7ee3" category="cell">21 ^1^</block>
   <block id="c7867e37fc822edce03899d5be8cd610" category="cell">19 ^2^</block>
   <block id="64d21a165becbe18d275a66aac4f8e8e" category="list-text">21 dischi dati è il limite per le _nuove_ distribuzioni di Cloud Volumes ONTAP. Se si aggiorna un sistema creato con la versione 9.7 o precedente, il sistema continua a supportare 22 dischi. Un disco dati in meno è supportato sui nuovi sistemi che utilizzano questi tipi di istanza a causa dell'aggiunta di un disco core a partire dalla versione 9.8.</block>
   <block id="a9698a2172c5fcc72b7ecd7910403955" category="section-title">Nodo singolo con BYOL</block>
-  <block id="aaa9a5ed21c4e4c107aab47a353049bc" category="cell">Capacità massima del sistema con una licenza</block>
-  <block id="cabc996760a00c42a2b15b388054d050" category="cell">Capacità massima del sistema con più licenze</block>
   <block id="bb49543449782c0f1b87b3ef8f49a6be" category="cell">*Solo dischi*</block>
   <block id="e3185eb0708df4883935910ebf26f8db" category="cell">*Dischi + data tiering*</block>
   <block id="9010e525ec80d0fdea3d56191f64ce39" category="cell">2 PiB</block>
@@ -6199,10 +6194,6 @@
   <block id="3bf6fac8bc39cb7e3c1edfe9268b14b0" category="section-title">Limite Storage VM per tipo di istanza EC2</block>
   <block id="a5b344442a7f99e2e79adb073bfb1038" category="paragraph">Quando si crea una VM di storage aggiuntiva, è necessario allocare indirizzi IP privati alla porta e0a. La tabella seguente identifica il numero massimo di IP privati per interfaccia, nonché il numero di indirizzi IP disponibili sulla porta e0a dopo che Cloud Volumes ONTAP è stato implementato. Il numero di indirizzi IP disponibili influisce direttamente sul numero massimo di VM di storage per quella configurazione.</block>
   <block id="a82d514a52f97758466710e041c313fc" category="paragraph">Le istanze elencate di seguito sono per le famiglie di istanze c5, m5 e r5.</block>
-  <block id="1366f0348bc5150f4bfb015f73007698" category="cell">Numero massimo di IP privati per interfaccia</block>
-  <block id="9688398ca921459c2303ebcabfda2d4c" category="cell">IP rimanenti dopo la distribuzione ^1^</block>
-  <block id="1ae34ab0959fe294d48889700148877c" category="cell">Max storage VM senza una mgmt LIF ^2,3^</block>
-  <block id="317581185520ee72d14e675ed1e0703f" category="cell">Numero massimo di storage VM con una mgmt LIF ^2,3^</block>
   <block id="161facfac0bb1a5934d0e7a8ae4e3a53" category="cell">*Singolo nodo*</block>
   <block id="691f76c3ba9ed69ffe57b9a3ac0156a5" category="cell">*.xlarge</block>
   <block id="9bf31c7ff062936a96d3c8bd1f8f2ff3" category="cell">15</block>
@@ -6293,10 +6284,8 @@
   <block id="b0e0c6760d9a4298c0d0582142ffe301" category="list-text">È possibile visualizzare la capacità massima del sistema quando si utilizzano solo dischi e quando si utilizzano dischi e il tiering dei dati freddi verso lo storage a oggetti.</block>
   <block id="e98bce0be8732d20b80eac572bcc68ff" category="list-text">I sistemi a nodo singolo e le coppie HA che utilizzano dischi gestiti hanno un massimo di 32 TiB per disco. Il numero di dischi supportati varia in base alle dimensioni della VM.</block>
   <block id="2238d2bddb746e5efc3e1ffb351260bc" category="list-text">I sistemi HA che utilizzano blob di pagina hanno un massimo di 8 TiB per blob di pagina. Il numero di dischi supportati varia in base alle dimensioni della VM.</block>
-  <block id="35d763acd264e7f10fbf35d2da58bfe3" category="list-text">Il limite di 896 TiB basato su disco elencato per i sistemi a nodo singolo con determinate dimensioni di VM è il limite _testato_.</block>
   <block id="d29b6be74fc4db7d655ea399e5f3cac6" category="admonition">Per i limiti massimi di capacità del sistema e di capacità di tiering dei dati per un singolo nodo, coppie HA in una singola zona di disponibilità con page blob e coppie HA in una singola e in più zone di disponibilità con shared managed disk, fare riferimento a <block ref="7184709fc91b33a5dc1db3aa29bb38fb" category="inline-xref-macro-rx"></block>.</block>
   <block id="50c51ed959c686d478aaf3f5e64ce255" category="cell">Dimensione della VM</block>
-  <block id="1522e1d48d50a8b533ccfa8eeaad6405" category="cell">Numero massimo di dischi dati per nodo</block>
   <block id="6ea9ab1baa0efb9e19094440c317e21b" category="cell">29</block>
   <block id="33f66f5b18b24875dca7a81c8f84c5b9" category="cell">896 TiB</block>
   <block id="d5dcfd54bc69651d879cec73cf9d8daa" category="cell">DS5_v2</block>
@@ -6314,7 +6303,6 @@
   <block id="c9fd038ef1b0a4aff10de6acb165cc6e" category="cell">L8s_v3</block>
   <block id="4f6a4cbdaf08582b62aaf83ac3c3d326" category="cell">384 TiB</block>
   <block id="fe7277fe906097ba0e91ac3e22919a44" category="section-title">Coppie HA in un'unica zona di disponibilità con blob di pagina</block>
-  <block id="7d77a94398a1ae91747e4416328465b2" category="cell">Numero massimo di dischi dati per una coppia HA</block>
   <block id="53139a86c213c175cf03e2105471a8f1" category="cell">232 TiB</block>
   <block id="ee5716fafa3df5e3f684da403a479cf7" category="cell">488 TiB</block>
   <block id="0a789230ce14d85dfbfef0f49344f939" category="cell">104 TiB</block>
@@ -8464,4 +8452,27 @@
   <block id="c047282af1fbc7c465d648951aecb7e4" category="paragraph">La Console ti consente di scegliere un'impostazione di velocità di scrittura per Cloud Volumes ONTAP, ad eccezione delle coppie ad alta disponibilità (HA) in Google Cloud. Prima di scegliere una velocità di scrittura, è importante che tu comprenda le differenze tra le impostazioni normale e alta, nonché i rischi e le raccomandazioni relativi all'utilizzo di velocità di scrittura elevate. <block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block>.</block>
   <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">30 novembre 2026</block>
   <block id="58ac139fcc18efc520c868ff99b7f3c2" category="sidebar">Cloud Volumes ONTAP e Google Cloud Data Boundary</block>
+  <block id="0be714cf25fa1d25515d5d68e00a2ae6" category="cell">Numero massimo di dischi supportati per nodo</block>
+  <block id="036c0f13232a83b5a2a4fcfa96d1c96c" category="cell">Capacità massima del sistema con dischi e tiering dei dati</block>
+  <block id="737b5faca8eda5579c394bf91dd1454f" category="cell">Capacità massima del sistema con una licenza</block>
+  <block id="a974babe00f0c052b441cca451175945" category="cell">Capacità massima del sistema con licenze multiple</block>
+  <block id="a11c977a50d5b006ebb4debd257c6e30" category="cell">Numero massimo di indirizzi IP privati per interfaccia</block>
+  <block id="882732702f8a78ab4772fded685d116c" category="cell">Numero di IP rimanenti dopo la distribuzione ^1^</block>
+  <block id="d9971670a4f4005034771a53a0891812" category="cell">Numero massimo di VM di storage senza una LIF di gestione ^2,3^</block>
+  <block id="0084eaa98f93a12df8d84740fd79db15" category="cell">Numero massimo di VM di storage con una LIF di gestione ^2,3^</block>
+  <block id="a97283bd285e3fbad6b13c021da9210a" category="list-text">Il limite di 896 TiB basato su disco indicato per i sistemi a nodo singolo e i sistemi HA per specifiche dimensioni di VM è il limite _testato_.</block>
+  <block id="6f2f4f2c62ff5049b59fba11ce404d4f" category="cell">Numero massimo di dischi dati supportati per nodo</block>
+  <block id="db0b4cb574e2c8a34b9046c9cf2e5781" category="cell">Capacità massima del sistema con soli dischi</block>
+  <block id="e3e42a42e85f2fc2ccae6c6ef862421e" category="cell">E8bds_v5</block>
+  <block id="a2589c2f743f001a6db0e737f2873ca2" category="cell">E16bds_v5</block>
+  <block id="73740bf10a390b88d6b358e3a0025725" category="cell">E32bds_v5</block>
+  <block id="3072287f8dc87941e54442e1dabb67e0" category="cell">E48bds_v5</block>
+  <block id="1163f253465d61322f1e20dc75b91f86" category="cell">E64bds_v5</block>
+  <block id="a5056fd24cbcf464044bd24c8792c005" category="cell">E104ids_v5</block>
+  <block id="be90c5f279fdcc160155a59db57bd03f" category="cell">E4ds_v6</block>
+  <block id="ee27853003d60c1010b3b908c3b3c81f" category="cell">E20ds_v6</block>
+  <block id="70812705d20f186ab832777e997d22a2" category="cell">E32ds_v6</block>
+  <block id="ae46a22d035edfa7b7a49e0f19c658b4" category="cell">E48ds_v6</block>
+  <block id="c350c88b9c120f7f1550a8b76637ceab" category="cell">E64ds_v6</block>
+  <block id="e5b886692c1530e384011352b5fa4aef" category="cell">Numero massimo di dischi dati supportati per una coppia HA</block>
 </blocks>
