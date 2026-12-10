@@ -144,6 +144,7 @@ includedPermissions:
 - compute.instanceGroups.get
 - compute.instances.get
 - compute.regionBackendServices.get
+- compute.resourcePolicies.get
 - config.deployments.create
 - config.deployments.get
 - config.deployments.getLock
@@ -175,7 +176,7 @@ Se esegui lo strumento in modalità privata o in un ambiente protetto, aggiungi 
 .Includi autorizzazioni aggiuntive per le distribuzioni tra progetti (Console agent in un progetto, Cloud Volumes ONTAP in un altro)
 [%collapsible]
 ====
-In una distribuzione tra progetti, crei il file YAML precedente per il progetto dell'agente della Console. Devi creare un secondo file YAML con le seguenti autorizzazioni per il progetto in cui si trovano le risorse di Cloud Volumes ONTAP:
+In una distribuzione tra progetti, crea il file YAML precedente per il progetto dell'agente della console. Devi creare un secondo file YAML con le seguenti autorizzazioni per il progetto in cui risiedono le risorse Cloud Volumes ONTAP:
 
 [source, cli]
 ----
@@ -190,6 +191,7 @@ includedPermissions:
 - compute.instanceGroups.get
 - compute.instances.get
 - compute.regionBackendServices.get
+- compute.resourcePolicies.get
 - deploymentmanager.deployments.get
 - deploymentmanager.deployments.list
 - deploymentmanager.manifests.get
