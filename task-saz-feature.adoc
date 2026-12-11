@@ -14,35 +14,28 @@ summary: Abilita la funzionalità VMOrchestratorZonalMultiFD in Azure per distri
 
 
 [role="lead"]
-Per distribuire istanze VM di Cloud Volumes ONTAP in zone di disponibilità (AZ) singole con storage localmente ridondante (LRS) in Azure, attiva la `Microsoft.Compute/VMOrchestratorZonalMultiFD`funzionalità per le tue sottoscrizioni. In modalità ad alta disponibilità (HA), questa funzionalità ti consente di distribuire nodi in domini di errore separati nella stessa zona di disponibilità.
+Per distribuire istanze VM di Cloud Volumes ONTAP in zone di disponibilità (AZ) singole con storage a ridondanza locale (LRS) in Azure, attiva la funzionalità Microsoft `Microsoft.Compute/VMOrchestratorZonalMultiFD` per le tue sottoscrizioni. In modalità ad alta disponibilità (HA), questa funzionalità ti consente di distribuire nodi in domini di errore separati nella stessa zona di disponibilità.
 
 Se non si attiva questa funzionalità, la distribuzione zonale non avviene e diventa effettiva la precedente distribuzione non zonale LRS.
 
 Per informazioni sulla distribuzione delle VM in una singola zona di disponibilità, consulta link:concept-ha-azure.html["Coppie ad alta disponibilità in Azure"].
 
-
-NOTE: Esegui questa operazione come utente con privilegi di "Owner".
+Esegui questi passaggi come utente con privilegi di "Owner":
 
 .Passi
-. Accedi ad Azure Cloud Shell dal portale di Azure. Per istruzioni dettagliate, consulta https://learn.microsoft.com/en-us/azure/cloud-shell/get-started/["Documentazione di Microsoft Azure: Introduzione ad Azure Cloud Shell"^].
-. Per registrarti alla `Microsoft.Compute/VMOrchestratorZonalMultiFD` funzionalità, imposta l'ambito dell'account, quindi registra la funzionalità:
+. Accedi ad Azure Cloud Shell dal portale di Azure. Per informazioni, consulta la  https://learn.microsoft.com/en-us/azure/cloud-shell/get-started/["Documentazione di Microsoft Azure: Introduzione ad Azure Cloud Shell"^].
+. Registrati per la `Microsoft.Compute/VMOrchestratorZonalMultiFD` funzionalità eseguendo questo comando:
 +
-[source, cli]
-----
-az account set -s _<Azure_subscription_name_or_ID>_
-az feature register --name VMOrchestratorZonalMultiFD --namespace Microsoft.Compute
-----
-. Verifica lo stato della registrazione con il comando `az feature show -n VMOrchestratorZonalMultiFD --namespace Microsoft.Compute`. Se la registrazione è andata a buon fine, l'output sarà simile a questo esempio:
+[]
+====
+az account set -s _<Azure_subscription_name_or_ID>_ az feature register --name VMOrchestratorZonalMultiFD --namespace Microsoft.Compute
+
+====
+. Verifica lo stato della registrazione eseguendo questo comando, che restituisce un output simile a questo esempio:
 +
-[source, cli]
-----
-{
-  "id": "/subscriptions/_<ID>_/providers/Microsoft.Features/providers/Microsoft.Compute/features/VMOrchestratorZonalMultiFD",
-  "name": "Microsoft.Compute/VMOrchestratorZonalMultiFD",
-  "properties": {
-    "state": "Registered"
-  },
-  "type": "Microsoft.Features/providers/features"
-}
-----
+[]
+====
+az feature show -n VMOrchestratorZonalMultiFD --namespace Microsoft.Compute { "id": "/subscriptions/_<ID>_/providers/Microsoft.Features/providers/Microsoft.Compute/features/VMOrchestratorZonalMultiFD", "name": "Microsoft.Compute/VMOrchestratorZonalMultiFD", "properties": { "state": "Registered" }, "type": "Microsoft.Features/providers/features" }
+
+====
 
